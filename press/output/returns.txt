@@ -1,0 +1,9 @@
+$ npx -y @taifoon/didit returns --json | grep -A6 '"returns"'
+  "returns": {
+    "fields": [
+      "subject",
+      "status",
+      "score",
+      "total_hits",
+      "hits"
+EXIT 0
