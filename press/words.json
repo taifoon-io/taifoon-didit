@@ -1,0 +1,83 @@
+{
+  "about": "The words the press images print, and the commands the announcement quotes, in one place. press/render.mjs fills the {names} and lays them out; it holds no sentence of its own. Every command is run as written (the published command as this checkout's CLI) and its output saved under press/output/; the ones in commands are drawn, the ones in checks only saved.",
+  "kicker": "[ INTEGRATION · DIDIT ]",
+  "title": [
+    "Your AI agent screens a name",
+    "with Didit, from one npx line."
+  ],
+  "sub": [
+    "Sanctions, PEP and adverse media, paid per check",
+    "on the network your agent already holds."
+  ],
+  "center": {
+    "top": "ONE PRICE",
+    "mid": "{symbol}",
+    "bottom": "per check",
+    "foot": "ON {networks} NETWORKS"
+  },
+  "footer": {
+    "left": "TAIFOON.IO",
+    "mid": "NO KEY · NO SIGN-UP · NOTHING TO INSTALL",
+    "box": "NPM · @TAIFOON/DIDIT"
+  },
+  "terminal": {
+    "title": "taifoon-didit",
+    "caption": "TAIFOON × DIDIT · OUTPUT OF THE COMMAND ABOVE"
+  },
+  "commands": {
+    "lines": "npx -y @taifoon/didit terms | tail -1",
+    "terms": "npx -y @taifoon/didit terms | grep -E '\"name\"|\"price\"'",
+    "prove": "npx -y @taifoon/didit prove base",
+    "returns": "npx -y @taifoon/didit returns --json | grep -A6 '\"returns\"'"
+  },
+  "checks": {
+    "returns": "npx -y @taifoon/didit returns | tail -1",
+    "help": "npx -y @taifoon/didit help"
+  },
+  "partner": {
+    "plain": true,
+    "kicker": "[ PARTNERSHIP · DIDIT ]",
+    "title": [
+      "Taifoon and Didit team up",
+      "on identity checks for AI agents."
+    ],
+    "sub": [
+      "Any agent screens a person or a company by name,",
+      "and pays per check on the network it holds."
+    ],
+    "center": {
+      "top": "ONE PRICE",
+      "mid": "{symbol}",
+      "bottom": "per check",
+      "foot": ""
+    },
+    "pillars": [
+      {
+        "label": "CHECK",
+        "lines": [
+          "a person or a company,",
+          "screened by name with Didit"
+        ]
+      },
+      {
+        "label": "PAY",
+        "lines": [
+          "per check, on the network",
+          "the agent already holds"
+        ]
+      },
+      {
+        "label": "PROVE",
+        "lines": [
+          "every answer checked by code,",
+          "the payment proven under one root"
+        ]
+      }
+    ],
+    "footer": {
+      "left": "TAIFOON.IO",
+      "mid": "IDENTITY CHECKS · AGENT PAYMENTS · PROVEN",
+      "box": "DIDIT.ME"
+    }
+  }
+}

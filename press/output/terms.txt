@@ -1,0 +1,26 @@
+$ npx -y @taifoon/didit terms | grep -E '"name"|"price"'
+      "name": "Base",
+      "price": "0.2412 USDC"
+      "name": "Arbitrum One",
+      "price": "0.2412 USDC"
+      "name": "Arc",
+      "price": "0.2412 USDC"
+      "name": "Robinhood Chain",
+      "price": "0.2412 USDG"
+      "name": "Monad",
+      "price": "0.2412 USDC"
+      "name": "Avalanche C-Chain",
+      "price": "0.2412 USDC"
+      "name": "Incentiv",
+      "price": "0.2412 USDC"
+      "name": "Incentiv",
+      "price": "0.2412 USDC"
+      "name": "Solana",
+      "price": "0.2412 USDC"
+      "name": "Starknet",
+      "price": "0.2412 USDC"
+      "name": "icp:1",
+      "price": "241200 ckUSDC units"
+      "name": "icp:1",
+      "price": "15957922 ICP units"
+EXIT 0

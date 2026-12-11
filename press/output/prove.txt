@@ -1,0 +1,19 @@
+$ npx -y @taifoon/didit prove base
+# prove
+{
+  "network": "eip155:8453",
+  "clock": {
+    "status": "collecting",
+    "ours": 69126397,
+    "tip": 69126422
+  },
+  "proven": true,
+  "block": {
+    "number": 69126397,
+    "hash": "0x1f4c7100249de59a4a3b08e2d1d56721cdc9ad1b8ba2d6d53a0885b98b79ac04",
+    "siblings_to_root": 11
+  },
+  "read": "https://coord.taifoon.dev/v1/root/proof/8453/69126397"
+}
+→ proven under the Taifoon root: https://coord.taifoon.dev/v1/root/proof/8453/69126397
+EXIT 0

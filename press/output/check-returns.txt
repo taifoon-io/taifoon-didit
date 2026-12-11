@@ -1,0 +1,3 @@
+$ npx -y @taifoon/didit returns | tail -1
+→ takes full_name; returns subject, status, total_hits, hits; checked by code before the seller is paid: https://coord.taifoon.dev/v1/x402/class/identity.verify
+EXIT 0

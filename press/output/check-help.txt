@@ -1,0 +1,12 @@
+$ npx -y @taifoon/didit help
+taifoon-didit <verb> [--json]   (an identity check by Didit, paid on any network the check takes)
+  demo                                                 the check's terms, then what it returns; pays nothing (the default)
+  terms                                                the check's price and every network it takes, from its live 402
+  returns                                              what the check takes and what it returns, from its own schema
+  plan <network> <payer> [--userop]                    the payment your own wallet signs on that network, read from the chain; nothing is signed here
+  verify <network> --payload <file|json>               the network's payment service checks your signed payment; nothing settles
+  pay <network> --payload <file|json> --input <json>   send your signed payment with the name to check; the check comes back
+  sale <sale-id>                                       a paid check's sale: the network, the payment and where the seller's payout stands
+  prove <network> [tx]                                 a payment, or the network's newest block, proven under the Taifoon root
+  --json prints the answer alone, as JSON, for scripts
+EXIT 0
