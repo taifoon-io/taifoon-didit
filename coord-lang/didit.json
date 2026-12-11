@@ -1,0 +1,317 @@
+{
+  "generated_from": "coord lang/gen/venues-registry.json (didit), class-aliases.json, pay-in.json (doors, facilitators), settle-rule.json (pay and quote tokens) and chain-kinds.json, by scripts/vendor.mjs; never edit by hand",
+  "seller": {
+    "venue": "didit",
+    "name": "Didit",
+    "what": "one AML screening of a person or a company by name: sanctions, PEP and adverse-media hits, each with a match score and a risk score, and the check's status (Approved, In Review or Declined)"
+  },
+  "wall": {
+    "class": "identity.verify",
+    "category_class": "legal_compliance.identity"
+  },
+  "networks": {
+    "eip155:143": {
+      "key": "143",
+      "name": "Monad",
+      "family": "evm"
+    },
+    "eip155:24101": {
+      "key": "24101",
+      "name": "Incentiv",
+      "family": "evm"
+    },
+    "eip155:42161": {
+      "key": "42161",
+      "name": "Arbitrum One",
+      "family": "evm"
+    },
+    "eip155:43114": {
+      "key": "43114",
+      "name": "Avalanche C-Chain",
+      "family": "evm"
+    },
+    "eip155:4663": {
+      "key": "4663",
+      "name": "Robinhood Chain",
+      "family": "evm"
+    },
+    "eip155:5042": {
+      "key": "5042",
+      "name": "Arc",
+      "family": "evm"
+    },
+    "eip155:8453": {
+      "key": "8453",
+      "name": "Base",
+      "family": "evm"
+    },
+    "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": {
+      "key": "solana",
+      "name": "Solana",
+      "family": "solana"
+    },
+    "starknet:SN_MAIN": {
+      "key": "starknet",
+      "name": "Starknet",
+      "family": "starknet"
+    }
+  },
+  "tokens": {
+    "eip155:143": [
+      {
+        "symbol": "USDC",
+        "address": "0x754704bc059f8c67012fed69bc8a327a5aafb603",
+        "decimals": 6
+      }
+    ],
+    "eip155:24101": [
+      {
+        "symbol": "USDC",
+        "address": "0x16e43840d8d79896a389a3de85ab0b0210c05685",
+        "decimals": 6
+      }
+    ],
+    "eip155:42161": [
+      {
+        "symbol": "USDC",
+        "address": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "decimals": 6
+      }
+    ],
+    "eip155:43114": [
+      {
+        "symbol": "USDC",
+        "address": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+        "decimals": 6
+      }
+    ],
+    "eip155:4663": [
+      {
+        "symbol": "USDG",
+        "address": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+        "decimals": 6
+      }
+    ],
+    "eip155:5042": [
+      {
+        "symbol": "USDC",
+        "address": "0x3600000000000000000000000000000000000000",
+        "decimals": 6
+      }
+    ],
+    "eip155:8453": [
+      {
+        "symbol": "USDC",
+        "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "decimals": 6
+      }
+    ],
+    "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": [
+      {
+        "symbol": "USDC",
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "decimals": 6
+      }
+    ],
+    "starknet:SN_MAIN": [
+      {
+        "symbol": "USDC",
+        "address": "0x033068f6539f8e6e6b131e6b2b814e6c34a5224bc66947c47dab9dfee93b35fb",
+        "decimals": 6
+      },
+      {
+        "symbol": "STRK",
+        "address": "0x04718f5a0fc34cc1af16a1cdee98ffb20c31f5cd61d6ab07201858f4287c938d",
+        "decimals": 18
+      }
+    ]
+  },
+  "doors": {
+    "eip155:8453": {
+      "settled_by": "cdp"
+    },
+    "eip155:42161": {
+      "settled_by": "cdp"
+    },
+    "eip155:5042": {
+      "settled_by": "ultravioleta"
+    },
+    "eip155:4663": {
+      "settled_by": "ultravioleta"
+    },
+    "eip155:143": {
+      "settled_by": "ultravioleta"
+    },
+    "eip155:43114": {
+      "settled_by": "ultravioleta"
+    },
+    "eip155:24101": {
+      "settled_by": "incentiv"
+    },
+    "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": {
+      "settled_by": "payai"
+    }
+  },
+  "facilitators": {
+    "cdp": {
+      "url": "https://api.cdp.coinbase.com/platform/v2/x402",
+      "auth": "cdp-key",
+      "body": "standard",
+      "schemes": {
+        "eip155:8453": [
+          "exact"
+        ],
+        "eip155:42161": [
+          "exact"
+        ]
+      }
+    },
+    "payai": {
+      "url": "https://facilitator.payai.network",
+      "auth": "none",
+      "body": "standard",
+      "schemes": {
+        "eip155:8453": [
+          "exact"
+        ],
+        "eip155:42161": [
+          "exact"
+        ],
+        "eip155:43114": [
+          "exact"
+        ],
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": [
+          "exact"
+        ]
+      },
+      "fee_payer": {
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww"
+      }
+    },
+    "ultravioleta": {
+      "url": "https://facilitator.ultravioletadao.xyz",
+      "auth": "none",
+      "body": "top-level",
+      "schemes": {
+        "eip155:8453": [
+          "exact"
+        ],
+        "eip155:42161": [
+          "exact"
+        ],
+        "eip155:5042": [
+          "exact"
+        ],
+        "eip155:4663": [
+          "exact"
+        ],
+        "eip155:143": [
+          "exact"
+        ],
+        "eip155:43114": [
+          "exact"
+        ],
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": [
+          "exact"
+        ]
+      },
+      "fee_payer": {
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": "F742C4VfFLQ9zRQyithoj5229ZgtX2WqKCSFKgH2EThq"
+      }
+    },
+    "fluxa": {
+      "url": "https://facilitator.fluxapay.xyz",
+      "auth": "none",
+      "body": "standard",
+      "schemes": {
+        "eip155:8453": [
+          "exact"
+        ]
+      }
+    },
+    "openfacilitator": {
+      "url": "https://pay.openfacilitator.io",
+      "auth": "none",
+      "body": "standard",
+      "schemes": {
+        "eip155:8453": [
+          "exact"
+        ],
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": [
+          "exact"
+        ]
+      },
+      "fee_payer": {
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": "Hbe1vdFs4EQVVAzcV12muHhr6DEKwrT9roMXGPLxLBLP"
+      }
+    },
+    "dexter": {
+      "url": "https://x402.dexter.cash",
+      "auth": "none",
+      "body": "standard",
+      "schemes": {
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": [
+          "exact"
+        ]
+      },
+      "fee_payer": {
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp": "DeXterR2kQm8AvRHnNPatWkE46TfAcMeBDjb6FySoAb8"
+      }
+    },
+    "obol": {
+      "url": "https://x402.gcp.obol.tech",
+      "auth": "none",
+      "body": "standard",
+      "schemes": {
+        "eip155:8453": [
+          "exact"
+        ]
+      }
+    },
+    "primer": {
+      "url": "https://x402.primer.systems",
+      "auth": "none",
+      "body": "standard",
+      "schemes": {
+        "eip155:8453": [
+          "exact"
+        ],
+        "eip155:4663": [
+          "exact"
+        ]
+      }
+    },
+    "incentiv": {
+      "url": "https://x402.incentiv.io",
+      "auth": "none",
+      "body": "standard",
+      "schemes": {
+        "eip155:24101": [
+          "incentiv-eoa-tx",
+          "incentiv-userop"
+        ]
+      }
+    },
+    "vauban": {
+      "url": "https://pay.vauban.tech/x402-mainnet",
+      "auth": "none",
+      "body": "standard",
+      "schemes": {
+        "starknet:SN_MAIN": [
+          "exact",
+          "exact-pq"
+        ]
+      }
+    },
+    "taifoon": {
+      "url": "https://coord.taifoon.dev/v1/x402/starknet/facilitator",
+      "auth": "none",
+      "body": "standard",
+      "schemes": {
+        "starknet:SN_MAIN": [
+          "exact"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "PAYER": {
+  "says": "your paying address on an EVM network the check takes (`terms` lists them)",
+  "ci": {
+   "from": "node -e \"console.log(JSON.stringify({ a: '0x' + '1'.repeat(40) }))\"",
+   "path": "a"
+  }
+ },
+ "SOL_PAYER": {
+  "says": "your paying Solana address (the owner of its USDC account)",
+  "ci": {
+   "from": "node -e \"const { Keypair } = require('@solana/web3.js'); console.log(JSON.stringify({ a: Keypair.generate().publicKey.toBase58() }))\"",
+   "path": "a"
+  }
+ }
+}
