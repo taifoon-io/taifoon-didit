@@ -1,0 +1,76 @@
+{
+  "name": "@taifoon/didit",
+  "version": "0.1.0",
+  "description": "Pay for an identity check (Didit AML screening: sanctions, PEP and adverse-media hits for a person or a company) over x402 from an AI agent, in one npx command, on any network the check takes: read the price, plan the payment your own wallet signs, verify, pay, prove it under the Taifoon root. Holds no key.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "taifoon-didit": "bin/cli.mjs"
+  },
+  "files": [
+    "bin/cli.mjs",
+    "src",
+    "coord-lang",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/cli.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:live": "LIVE=1 node --test test/*.test.mjs",
+    "demo": "node bin/cli.mjs demo",
+    "public-check": "node bin/public-check.mjs",
+    "prepublishOnly": "npm test && node skills/run.mjs --check && node bin/public-check.mjs"
+  },
+  "dependencies": {
+    "@solana/spl-token": "0.4.14",
+    "@solana/web3.js": "1.98.4",
+    "@taifoon/incentiv": "0.2.0"
+  },
+  "devDependencies": {
+    "viem": "2.21.55"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taifoon-io/taifoon-didit.git"
+  },
+  "homepage": "https://github.com/taifoon-io/taifoon-didit#readme",
+  "bugs": {
+    "url": "https://github.com/taifoon-io/taifoon-didit/issues"
+  },
+  "keywords": [
+    "didit",
+    "kyc",
+    "aml",
+    "aml-screening",
+    "sanctions",
+    "pep",
+    "identity",
+    "compliance",
+    "x402",
+    "x402-payments",
+    "ai-agents",
+    "agent-payments",
+    "usdc",
+    "pay-per-call",
+    "http-402",
+    "solana",
+    "incentiv",
+    "mcp",
+    "agent-skills",
+    "cli",
+    "npx",
+    "taifoon"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "author": "Taifoon (https://www.taifoon.io)"
+}

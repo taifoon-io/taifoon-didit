@@ -1,0 +1,53 @@
+{
+  "about": "The words the CLI prints, in one place: the help of each verb and the last line of each answer. bin/cli.mjs fills the {names}; it holds no sentence of its own.",
+  "usage": "taifoon-didit <verb> [--json]   (an identity check by {seller}, paid on any network the check takes)",
+  "json": "--json prints the answer alone, as JSON, for scripts",
+  "verbs": {
+    "demo": "the check's terms, then what it returns; pays nothing (the default)",
+    "terms": "the check's price and every network it takes, from its live 402",
+    "returns": "what the check takes and what it returns, from its own schema",
+    "plan <network> <payer> [--userop]": "the payment your own wallet signs on that network, read from the chain; nothing is signed here",
+    "verify <network> --payload <file|json>": "the network's payment service checks your signed payment; nothing settles",
+    "pay <network> --payload <file|json> --input <json>": "send your signed payment with the name to check; the check comes back",
+    "sale <sale-id>": "a paid check's sale: the network, the payment and where the seller's payout stands",
+    "prove <network> [tx]": "a payment, or the network's newest block, proven under the Taifoon root"
+  },
+  "last": {
+    "terms": "→ {price} an identity check, payable on {networks} networks: {url}",
+    "returns": "→ takes {takes}; returns {returns}; {rule} before the seller is paid: {url}",
+    "plan": "→ sign it with {sign}, then: npx -y @taifoon/didit verify {network} --payload payment.json",
+    "plan_short": "→ on chain now: {estimate}; sign it with {sign}, then: npx -y @taifoon/didit verify {network} --payload payment.json",
+    "verify_ok": "→ the payment service accepts it; pay with: npx -y @taifoon/didit pay {network} --payload payment.json --input '{\"full_name\":\"…\"}'",
+    "verify_refused": "→ the payment service refuses it: {reason}",
+    "pay_ok": "→ {status}, {hits} hits; prove the payment: npx -y @taifoon/didit prove {network} {tx}",
+    "pay_refused": "→ the check answered {status}; nothing was settled",
+    "sale": "→ payout {state}: {url}",
+    "prove": "→ proven under the Taifoon root: {url}",
+    "prove_not": "→ not under the Taifoon root yet: {url}",
+    "failed": "→ {verb} stopped: {reason}"
+  },
+  "estimate": {
+    "enough": "the payer holds enough",
+    "short": "the payer holds {balance} of {amount}",
+    "simulated": "a mainnet simulation passes",
+    "simulation_refused": "a mainnet simulation refuses it ({err})",
+    "gas": "the chain estimates the transfer at {gas} gas",
+    "gas_refused": "the chain refuses to estimate the transfer ({err})"
+  },
+  "refusal": {
+    "no_network": "name a network the check takes: {networks}",
+    "no_payer": "name the paying address: plan <network> <address>",
+    "no_payload": "name the signed payment: --payload payment.json (or the JSON itself)",
+    "no_accept": "the check's 402 offers no {scheme} entry on {network} (status {status})",
+    "no_rpc": "no public RPC for {network} in the coord rotation",
+    "no_plan": "this package does not build the {scheme} payment on {network} yet; its 402 entry is in `terms --json`",
+    "no_facilitator": "no keyless payment service checks {scheme} on {network}",
+    "rail_refused": "the {network} route refuses this check: {reason}",
+    "not_under_root": "{network} is not under the Taifoon root",
+    "no_sale": "name the sale: sale <sale-id> (a paid check answers with it)"
+  },
+  "rules": {
+    "code_only": "checked by code",
+    "_": "graded ({rule})"
+  }
+}

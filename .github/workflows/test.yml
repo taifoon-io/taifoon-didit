@@ -1,0 +1,29 @@
+name: test
+on:
+  push:
+    branches: [master]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm ci
+      - name: offline tests (the EVM payment held to viem's EIP-712, the words, the payment services)
+        run: npm test
+      - name: live reads (the check's 402, payments planned from each chain, the payment services' /verify, block proofs); nothing is sent
+        run: npm run test:live
+      - name: the demo stops at the 402
+        run: |
+          node bin/cli.mjs demo > demo.out && grep -q '"status": 402' demo.out
+      - name: no address of ours in the repo
+        run: node bin/public-check.mjs
+      - name: the vendored rows have their shape
+        run: |
+          curl -fsSL https://github.com/cue-lang/cue/releases/download/v0.11.0/cue_v0.11.0_linux_amd64.tar.gz | tar xz -C "$RUNNER_TEMP" cue
+          "$RUNNER_TEMP/cue" vet -c cue/didit.cue coord-lang/didit.json
+      - run: npm pack --dry-run

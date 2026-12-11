@@ -1,0 +1,20 @@
+{
+ "pre": "Node 18 or newer. Every command runs with npx; nothing to install. Nothing here pays, holds a key or signs.",
+ "steps": [
+  {
+   "id": "terms",
+   "says": "Read the check's price and every network it takes, from its live HTTP 402. Each network lists its scheme and its price in that network's token; `--json` adds the full 402 entries a wallet pays against.",
+   "run": [{ "sh": "npx -y @taifoon/didit terms --json", "expect": { "json": ["check", "status", "networks[].network", "networks[].price", "accepts[].payTo"] } }]
+  },
+  {
+   "id": "returns",
+   "says": "Read what the check takes (a name, and optionally the entity type, date of birth and nationality) and what it returns (the subject, a status, the hits and their count), from the 402's own schema, and how the answer is checked before the seller is paid.",
+   "run": [{ "sh": "npx -y @taifoon/didit returns --json", "expect": { "json": ["takes.required", "returns.required", "graded.rule"] } }]
+  },
+  {
+   "id": "prove",
+   "says": "Read the newest block of a network the check takes, proven under the Taifoon root (any network `terms` lists, by its name).",
+   "run": [{ "sh": "npx -y @taifoon/didit prove base --json", "expect": { "json": ["proven", "block.number", "read"] } }]
+  }
+ ]
+}
